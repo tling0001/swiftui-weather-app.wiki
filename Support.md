@@ -6,7 +6,7 @@ Welcome to Atmos! We're here to help you get the most out of your weather app.
 
 If you encounter a problem, have a question, or want to suggest a feature, you can contact us by opening a GitHub issue:
 
-[[Report a Problem or Request a Feature](https://github.com/tling0001/swiftui-weather-app/issues/new/choose)](https://github.com/tling0001/swiftui-weather-app/issues/new/choose)
+[Report a Problem or Request a Feature](https://github.com/tling0001/swiftui-weather-app/issues/new/choose)
 
 Please include:
 - A description of the problem
